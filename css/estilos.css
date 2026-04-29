@@ -1,0 +1,138 @@
+body{
+    background-color: rgb(21, 17, 27);
+    background-size: cover;
+    color: azure;
+}
+.padre{
+    background-color: rgb(33, 69, 74);
+    padding: 10px;
+}
+header{
+    width: 100%;
+    background-color: rgb(33, 66, 76);
+}
+.logo{
+    background-color: rgb(0, 0, 0);
+    width: 50px;
+    height: 50px;
+    padding: 5px;
+}
+.titulo{
+    background-color: rgba(13, 9, 25, 0.682);
+    width: 100%;
+    height: 50px;
+    color: rgb(191, 251, 253);
+    font-size: 50px;
+    font-family: Georgia;
+    text-align: center;
+    text-decoration: underline;
+    padding: 5px;
+    margin: 5px;
+}
+nav{
+    width: 100%;
+    height: 50%;
+    background-color: rgb(15, 29, 31);
+    margin: 5px;   
+}
+.caja{
+    width: 90%;
+    height: 35px;
+    border: 3px;
+    border-style:groove ;
+    border-radius: 10px;
+    background-color: rgb(26, 34, 53);
+    border-color: rgb(191, 251, 253);
+    padding: 6px;
+    margin: 10px;
+    font-size: 24px;
+    text-align: center;
+    font-family: Georgia;
+   
+} 
+section{
+    background-color: rgb(19, 43, 41);
+    margin: 5px;
+    color: rgb(121, 253, 253);
+    padding: 10px;
+    font-size: 24px;
+    font-family: Georgia, serif;
+}
+footer{
+    background-color: black;
+    color: rgb(179, 252, 255);
+    margin: 7px;
+    padding: 10px;
+    border-color: rgb(190, 244, 244);
+    border-radius: 6px;
+    border-style: outset;
+    font-size: 20px;
+    text-align: center;
+}
+img{ 
+    
+    width: 100%;
+    height: 100%;    
+}
+a{
+    text-decoration: none ;
+    color: rgb(205, 250, 241);
+    transition: 1.2s;
+    
+}
+a:hover{
+    color: rgb(127, 240, 255);
+    text-decoration: underline;
+}
+.imgs img{  
+    height: 300px;
+    width: 300px;
+    text-align: center;
+    
+}
+h4{
+    color: rgb(153, 241, 255);
+    
+}
+h3{
+    color: rgb(198, 203, 252);
+}
+h2{
+    color: rgb(160, 190, 255);
+}
+nav table tr{
+    display: flex;
+    flex-wrap: wrap;
+}
+#tabla{
+    margin: 12px;
+    height: 90%;
+    width: 90%;
+    border: 6px;
+    border-color: rgb(191, 251, 253);  
+    background-color: black; 
+    border-style: double;
+    padding: 10px;   
+}
+.sistemop{
+    height: 33%;
+    width: 33%;
+    margin: 10px;
+    padding: 10px;
+    margin: 10px;
+    border-style: dotted;
+    border: 3px;
+    border-color: rgb(191, 251, 253);
+}
+.imgs2{
+    
+    height: 40%;
+    width: 40%;    
+}
+.box{
+    background-color: rgb(20, 30, 40);
+    border: 2px solid rgb(131, 145, 245);
+    border-radius: 8px;
+    padding: 15px;
+    margin: 15px;
+}
